@@ -15,9 +15,9 @@
 ## 🧠 &nbsp;About Me
 
 ```yaml
-name       : Abubakar
+name       : Abu Bakar
 location   : Islamabad, Pakistan
-experience : 3–5 years
+experience : 3+ years
 focus      : Full Stack · AI/ML · DevOps · Security · Data Engineering
 stacks     : MERN · MEAN · .NET · Python · Go · Rust
 currently  : Shipping 50 production-grade open source tools in 50 days
