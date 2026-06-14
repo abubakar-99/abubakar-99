@@ -196,7 +196,7 @@ class Abubakar:
 
 [![GitHub](https://img.shields.io/badge/GitHub-abubakar--99-181717?style=for-the-badge&logo=github)](https://github.com/abubakar-99)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/abubakar-99)
-[![Email](https://img.shields.io/badge/Email-Reach%20Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
+[![Email](https://img.shields.io/badge/Email-Reach%20Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:/codebyabubakar@gmail.com)
 
 </div>
 
